@@ -1,0 +1,6 @@
+{
+  "name": "CONGO LIFE 🇨🇩",
+  "description": "Realistic 3D open-world life simulation game set across the Democratic Republic of the Congo. Start with 200,000 CDF, work jobs, build businesses, buy homes and vehicles, and explore DRC cities in online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

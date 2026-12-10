@@ -1,0 +1,332 @@
+{
+  "entities": {
+    "UserAccountMeta": {
+      "title": "User Account Metadata",
+      "description": "Private metadata linking a Firebase Auth UID to a CONGO LIFE citizen account and current save schema version.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "playerId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 32
+        },
+        "email": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120
+        },
+        "saveSchemaVersion": {
+          "type": "integer"
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "playerId",
+        "username",
+        "email",
+        "saveSchemaVersion",
+        "gameVersion",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PlayerCloudSave": {
+      "title": "Player Cloud Save",
+      "description": "Permanent update-safe cloud snapshot of a player's full profile, CDF balance, houses, house designs, furniture, vehicles, jobs, salary history, inventory, achievements, and settings.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "playerId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "saveSchemaVersion": {
+          "type": "integer"
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "balanceCDF": {
+          "type": "number"
+        },
+        "bankSavingsCDF": {
+          "type": "number"
+        },
+        "totalEarnedCDF": {
+          "type": "number"
+        },
+        "cityId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "playerData": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 64
+            },
+            "footballPredictions": {
+              "type": "array"
+            },
+            "footballStats": {
+              "type": "object"
+            },
+            "arcadeHistory": {
+              "type": "array"
+            },
+            "arcadeStats": {
+              "type": "object"
+            },
+            "walletTransactions": {
+              "type": "array"
+            },
+            "phonePhotos": {
+              "type": "array"
+            },
+            "foodOrders": {
+              "type": "array"
+            },
+            "calendarAppointments": {
+              "type": "array"
+            },
+            "npcMessages": {
+              "type": "array"
+            },
+            "emergencyReports": {
+              "type": "array"
+            },
+            "phoneWallpaper": {
+              "type": "string"
+            }
+          }
+        },
+        "notifications": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "playerId",
+        "saveSchemaVersion",
+        "gameVersion",
+        "reason",
+        "balanceCDF",
+        "bankSavingsCDF",
+        "totalEarnedCDF",
+        "cityId",
+        "language",
+        "playerData",
+        "notifications",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PlayerCloudBackup": {
+      "title": "Player Cloud Backup Snapshot",
+      "description": "Immutable milestone backup snapshot protecting player progress across game updates and preventing accidental data loss.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "playerId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "backupId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "saveSchemaVersion": {
+          "type": "integer"
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "balanceCDF": {
+          "type": "number"
+        },
+        "summary": {
+          "type": "object",
+          "properties": {}
+        },
+        "playerData": {
+          "type": "object",
+          "properties": {}
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "playerId",
+        "backupId",
+        "trigger",
+        "saveSchemaVersion",
+        "gameVersion",
+        "balanceCDF",
+        "summary",
+        "playerData",
+        "createdAt"
+      ]
+    },
+    "PublicPlayerProfile": {
+      "title": "Public Player Summary",
+      "description": "Publicly readable non-PII citizen display profile without email or credentials.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "playerId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 32
+        },
+        "characterName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "cityId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "reputation": {
+          "type": "number"
+        },
+        "netWorthCDF": {
+          "type": "number"
+        },
+        "shiftsCompleted": {
+          "type": "integer"
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "playerId",
+        "username",
+        "characterName",
+        "cityId",
+        "reputation",
+        "netWorthCDF",
+        "shiftsCompleted",
+        "gameVersion",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccountMeta" },
+      "description": "Private user account metadata and PII isolation root keyed by Firebase Auth UID."
+    },
+    "/users/{userId}/saves/{saveId}": {
+      "schema": { "$ref": "#/entities/PlayerCloudSave" },
+      "description": "Update-safe primary player cloud save state owned by userId."
+    },
+    "/users/{userId}/backups/{backupId}": {
+      "schema": { "$ref": "#/entities/PlayerCloudBackup" },
+      "description": "Immutable milestone backup snapshots for account recovery and update safety."
+    },
+    "/publicProfiles/{userId}": {
+      "schema": { "$ref": "#/entities/PublicPlayerProfile" },
+      "description": "Non-PII public profile card separated from private user account data."
+    }
+  }
+}

@@ -1,0 +1,2118 @@
+{
+  "dbSchemaVersion": 4,
+  "lastGameVersion": "3.1.0",
+  "appliedMigrations": [
+    {
+      "version": "3.1.0",
+      "schemaVersion": 4,
+      "migratedAt": 1796727050814,
+      "accountsMigrated": 1
+    }
+  ],
+  "accounts": {
+    "plr_56a5c356-ca5": {
+      "player": {
+        "id": "plr_56a5c356-ca5",
+        "username": "ShiftTester",
+        "email": "shifttest_1796650565100@test.cd",
+        "role": "player",
+        "balanceCDF": 200000,
+        "bankSavingsCDF": 0,
+        "energy": 100,
+        "hunger": 89.39999999999998,
+        "reputation": 10,
+        "totalEarnedCDF": 0,
+        "cityId": "kinshasa",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 18,
+          "yaw": 3.141592653589793
+        },
+        "language": "en",
+        "character": {
+          "name": "ShiftTester",
+          "gender": "masculine",
+          "skinTone": "#7c4b32",
+          "hairStyle": "short_fade",
+          "hairColor": "#18181b",
+          "faceStyle": "classic",
+          "outfit": "basic_tee",
+          "shoes": "basic_sandals",
+          "accessory": "none"
+        },
+        "job": null,
+        "lastShiftDate": "",
+        "jobHistory": {},
+        "salaryHistory": [],
+        "businesses": [],
+        "housing": {
+          "rentedPropertyId": null,
+          "ownedPropertyIds": [
+            "small_room_matonge"
+          ],
+          "activePropertyId": "small_room_matonge",
+          "furnitureIds": [
+            "furn_bed",
+            "furn_sofa",
+            "furn_tv",
+            "furn_table",
+            "furn_carpet",
+            "furn_stove",
+            "furn_fridge",
+            "furn_cabinet",
+            "furn_toilet",
+            "furn_shower",
+            "furn_sink",
+            "furn_lamp"
+          ],
+          "ownedFurnitureCounts": {
+            "furn_bed": 1,
+            "furn_sofa": 1,
+            "furn_tv": 1,
+            "furn_table": 1,
+            "furn_carpet": 1,
+            "furn_stove": 1,
+            "furn_fridge": 1,
+            "furn_cabinet": 1,
+            "furn_toilet": 1,
+            "furn_shower": 1,
+            "furn_sink": 1,
+            "furn_lamp": 1
+          },
+          "materialsInventory": {},
+          "customDesigns": {
+            "small_room_matonge": {
+              "propertyId": "small_room_matonge",
+              "updatedAt": 1796650565228,
+              "exteriorWallMaterial": "concrete",
+              "exteriorWallColor": "#faf5ef",
+              "floorMaterial": "tiles",
+              "floorColor": "#f5f5f4",
+              "roofStyle": "hip_tile",
+              "roofColor": "#9a3412",
+              "porchColor": "#cbd5e1",
+              "rooms": [
+                {
+                  "id": "room_living",
+                  "name": "Living Room",
+                  "x": -2.3,
+                  "z": 0,
+                  "width": 4.6,
+                  "depth": 7.8,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f5f5f4"
+                },
+                {
+                  "id": "room_bedroom",
+                  "name": "Bedroom",
+                  "x": 2.3,
+                  "z": -1.638,
+                  "width": 4.6,
+                  "depth": 4.524,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "wooden_floors",
+                  "floorColor": "#a16207"
+                },
+                {
+                  "id": "room_kitchen",
+                  "name": "Kitchen",
+                  "x": 1.242,
+                  "z": 2.262,
+                  "width": 2.484,
+                  "depth": 3.276,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#fefce8",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f1f5f9"
+                },
+                {
+                  "id": "room_bathroom",
+                  "name": "Bathroom",
+                  "x": 3.542,
+                  "z": 2.262,
+                  "width": 2.116,
+                  "depth": 3.276,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#f0f9ff",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#dbeafe"
+                }
+              ],
+              "walls": [
+                {
+                  "id": "w_div_bed",
+                  "x1": 0,
+                  "z1": -3.9,
+                  "x2": 0,
+                  "z2": -1.17,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_kitchen",
+                  "x1": 0,
+                  "z1": 2.184,
+                  "x2": 0,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_l",
+                  "x1": 0,
+                  "z1": 0.624,
+                  "x2": 1.012,
+                  "z2": 0.624,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_r",
+                  "x1": 2.484,
+                  "z1": 0.624,
+                  "x2": 4.6,
+                  "z2": 0.624,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_bath",
+                  "x1": 2.484,
+                  "z1": 1.9500000000000002,
+                  "x2": 2.484,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#f8fafc"
+                }
+              ],
+              "openings": [
+                {
+                  "id": "open_front_door",
+                  "type": "door",
+                  "x": -2.024,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "modern_wood",
+                  "color": "#78350f",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_front",
+                  "type": "window",
+                  "x": -3.4959999999999996,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "panoramic",
+                  "color": "#1e293b"
+                },
+                {
+                  "id": "open_win_back",
+                  "type": "window",
+                  "x": -1.9319999999999997,
+                  "z": -3.9,
+                  "rotY": 3.141592653589793,
+                  "style": "panoramic",
+                  "color": "#1e293b"
+                },
+                {
+                  "id": "open_win_bed",
+                  "type": "window",
+                  "x": 2.484,
+                  "z": -3.9,
+                  "rotY": 3.141592653589793,
+                  "style": "panoramic",
+                  "color": "#1e293b"
+                }
+              ],
+              "extensions": [
+                {
+                  "id": "ext_porch",
+                  "type": "porch",
+                  "x": -2.024,
+                  "z": 5.05,
+                  "width": 3.4,
+                  "depth": 2.1,
+                  "rotY": 0,
+                  "color": "#e2e8f0"
+                }
+              ],
+              "garden": [
+                {
+                  "id": "g_path_1",
+                  "type": "pathway",
+                  "x": -2.024,
+                  "z": 7.1,
+                  "rotY": 0,
+                  "color": "#cbd5e1"
+                },
+                {
+                  "id": "g_palm_1",
+                  "type": "palm_tree",
+                  "x": -6.1,
+                  "z": 6.3,
+                  "rotY": 0,
+                  "color": "#15803d"
+                },
+                {
+                  "id": "g_flower_1",
+                  "type": "flower_bed",
+                  "x": 3.3999999999999995,
+                  "z": 5.7,
+                  "rotY": 0,
+                  "color": "#f43f5e"
+                },
+                {
+                  "id": "g_fence_l",
+                  "type": "fence",
+                  "x": -6,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1"
+                },
+                {
+                  "id": "g_gate_main",
+                  "type": "gate",
+                  "x": -2.024,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_r",
+                  "type": "fence",
+                  "x": 5,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1"
+                }
+              ],
+              "furniture": [
+                {
+                  "id": "placed_furn_bed_0",
+                  "itemId": "furn_bed",
+                  "x": 2.484,
+                  "y": 0,
+                  "z": -2.418,
+                  "rotY": 0,
+                  "color": "#f59e0b",
+                  "style": "modern_platform",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sofa_1",
+                  "itemId": "furn_sofa",
+                  "x": -3.4959999999999996,
+                  "y": 0,
+                  "z": -0.702,
+                  "rotY": 1.5707963267948966,
+                  "color": "#b45309",
+                  "style": "sectional_luxe",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_tv_2",
+                  "itemId": "furn_tv",
+                  "x": -0.644,
+                  "y": 0,
+                  "z": -0.702,
+                  "rotY": -1.5707963267948966,
+                  "color": "#0f172a",
+                  "style": "oled_wall",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_table_3",
+                  "itemId": "furn_table",
+                  "x": -2.116,
+                  "y": 0,
+                  "z": -0.702,
+                  "rotY": 0,
+                  "color": "#78350f",
+                  "style": "coffee_marble",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_carpet_4",
+                  "itemId": "furn_carpet",
+                  "x": -2.2079999999999997,
+                  "y": 0,
+                  "z": -0.702,
+                  "rotY": 0,
+                  "color": "#7c2d12",
+                  "style": "kuba_weave",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_stove_5",
+                  "itemId": "furn_stove",
+                  "x": 1.656,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.141592653589793,
+                  "color": "#94a3b8",
+                  "style": "gas_range",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_fridge_6",
+                  "itemId": "furn_fridge",
+                  "x": 0.644,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.141592653589793,
+                  "color": "#cbd5e1",
+                  "style": "french_door",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_cabinet_7",
+                  "itemId": "furn_cabinet",
+                  "x": 1.656,
+                  "y": 0,
+                  "z": 1.092,
+                  "rotY": 0,
+                  "color": "#f8fafc",
+                  "style": "upper_lower_set",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_toilet_8",
+                  "itemId": "furn_toilet",
+                  "x": 3.9099999999999997,
+                  "y": 0,
+                  "z": 2.964,
+                  "rotY": -1.5707963267948966,
+                  "color": "#ffffff",
+                  "style": "ceramic_modern",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_shower_9",
+                  "itemId": "furn_shower",
+                  "x": 3.8639999999999994,
+                  "y": 0,
+                  "z": 1.326,
+                  "rotY": 0,
+                  "color": "#bae6fd",
+                  "style": "walkin_glass",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sink_10",
+                  "itemId": "furn_sink",
+                  "x": 2.944,
+                  "y": 0,
+                  "z": 3.198,
+                  "rotY": 3.141592653589793,
+                  "color": "#ffffff",
+                  "style": "vanity_mirror",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_lamp_11",
+                  "itemId": "furn_lamp",
+                  "x": -3.8639999999999994,
+                  "y": 0,
+                  "z": -3.042,
+                  "rotY": 0,
+                  "color": "#fde68a",
+                  "style": "arc_floor",
+                  "isOn": true
+                }
+              ]
+            }
+          },
+          "savedDesignSlots": {},
+          "houseUpgrades": {},
+          "interiorTheme": "warm_terracotta",
+          "electricityBillDue": 0,
+          "waterBillDue": 0,
+          "rentDueAt": 0
+        },
+        "vehicles": [],
+        "activeVehicleId": null,
+        "inventory": [],
+        "friends": [],
+        "friendRequestsIn": [],
+        "friendRequestsOut": [],
+        "followingIds": [],
+        "savedGistIds": [],
+        "gistBio": "",
+        "completedMissionIds": [],
+        "visitedCities": [
+          "kinshasa"
+        ],
+        "createdAt": 1796650565227,
+        "lastActiveAt": 1796650565315,
+        "saveSchemaVersion": 4,
+        "lastMigratedVersion": "3.1.0"
+      },
+      "passwordHash": "1ac54b511fa4517ecb03c98e0e34cdc7eb6edcbca554f9c6cf9edf0a53a1d51c8a3a59dc981746bdbf7babe8d6ab5f20db96966b162ea72b086a5b1f131d9e38",
+      "passwordSalt": "0cfbc66aceb7f3a19b233a663a142b24",
+      "notifications": [
+        {
+          "id": "notif_1796727050828_y5cn",
+          "emoji": "🆕",
+          "titleKey": "notif.game_updated_title",
+          "bodyKey": "notif.game_updated_body",
+          "vars": {
+            "version": "3.1.0",
+            "summary": "Permanent Cloud Accounts & Update-Safe Save System: Google Cloud Sync, Automatic Progress Saving, Rotating Backups & Safe Schema Migrations — plus Houses, Daily Work Shifts, Shopping & Congolese Radio!"
+          },
+          "createdAt": 1796727050828,
+          "read": false
+        },
+        {
+          "id": "notif_1796650565300_ztcv",
+          "emoji": "🆕",
+          "titleKey": "notif.game_updated_title",
+          "bodyKey": "notif.game_updated_body",
+          "vars": {
+            "version": "3.0.0",
+            "summary": "Complete Congolese 3D Life Simulator: Physical Door Entry, DESIGN MY HOUSE Studio, Interactive Daily Work Shifts & Salary History, 3D Shopping Bags & Cashiers, Nightclubs & House Parties, plus Full Body Activities!"
+          },
+          "createdAt": 1796650565301,
+          "read": false
+        },
+        {
+          "id": "notif_1796650565227",
+          "emoji": "🇨🇩",
+          "titleKey": "notif.welcome_title",
+          "bodyKey": "notif.welcome_body",
+          "createdAt": 1796650565227,
+          "read": false
+        }
+      ],
+      "recoveryHash": "a7ff2ac8dfa965a7e829d9d67f75cf549138e5d00ae85ac6a0e595ca0b45c5c04c9412eb80898fe070321f70ada9df8f048144bc42cea3a53b29095e32aed287",
+      "recoverySalt": "03042536c607a79f0010b82538dcce4e"
+    },
+    "plr_20001ed8-97b": {
+      "player": {
+        "id": "plr_20001ed8-97b",
+        "username": "HouseTest_6633",
+        "email": "house_test_1796727086633@congolife.cd",
+        "role": "player",
+        "balanceCDF": 200000,
+        "bankSavingsCDF": 0,
+        "energy": 100,
+        "hunger": 89.09999999999997,
+        "reputation": 10,
+        "totalEarnedCDF": 0,
+        "cityId": "kinshasa",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 18,
+          "yaw": 3.141592653589793
+        },
+        "language": "en",
+        "character": {
+          "name": "HouseTest_6633",
+          "gender": "masculine",
+          "skinTone": "#7c4b32",
+          "hairStyle": "short_fade",
+          "hairColor": "#18181b",
+          "faceStyle": "classic",
+          "outfit": "basic_tee",
+          "shoes": "basic_sandals",
+          "accessory": "none"
+        },
+        "job": null,
+        "lastShiftDate": "",
+        "jobHistory": {},
+        "salaryHistory": [],
+        "businesses": [],
+        "housing": {
+          "rentedPropertyId": null,
+          "ownedPropertyIds": [
+            "small_room_matonge"
+          ],
+          "activePropertyId": "small_room_matonge",
+          "furnitureIds": [
+            "furn_bed",
+            "furn_sofa",
+            "furn_tv",
+            "furn_table",
+            "furn_carpet",
+            "furn_stove",
+            "furn_fridge",
+            "furn_cabinet",
+            "furn_toilet",
+            "furn_shower",
+            "furn_sink",
+            "furn_lamp"
+          ],
+          "ownedFurnitureCounts": {
+            "furn_bed": 1,
+            "furn_sofa": 1,
+            "furn_tv": 1,
+            "furn_table": 1,
+            "furn_carpet": 1,
+            "furn_stove": 1,
+            "furn_fridge": 1,
+            "furn_cabinet": 1,
+            "furn_toilet": 1,
+            "furn_shower": 1,
+            "furn_sink": 1,
+            "furn_lamp": 1
+          },
+          "materialsInventory": {},
+          "customDesigns": {
+            "small_room_matonge": {
+              "propertyId": "small_room_matonge",
+              "updatedAt": 1796727086784,
+              "exteriorWallMaterial": "concrete",
+              "exteriorWallColor": "#f59e0b",
+              "floorMaterial": "tiles",
+              "floorColor": "#f5f5f4",
+              "roofStyle": "hip_tile",
+              "roofColor": "#9a3412",
+              "porchColor": "#cbd5e1",
+              "rooms": [
+                {
+                  "id": "room_living",
+                  "name": "Living Room",
+                  "x": -2.3,
+                  "z": 0,
+                  "width": 4.6,
+                  "depth": 7.8,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f5f5f4"
+                },
+                {
+                  "id": "room_bedroom",
+                  "name": "Bedroom",
+                  "x": 2.3,
+                  "z": -1.64,
+                  "width": 4.6,
+                  "depth": 4.52,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "wooden_floors",
+                  "floorColor": "#a16207"
+                },
+                {
+                  "id": "room_kitchen",
+                  "name": "Kitchen",
+                  "x": 1.24,
+                  "z": 2.26,
+                  "width": 2.48,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#fefce8",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f1f5f9"
+                },
+                {
+                  "id": "room_bathroom",
+                  "name": "Bathroom",
+                  "x": 3.54,
+                  "z": 2.26,
+                  "width": 2.12,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#f0f9ff",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#dbeafe"
+                }
+              ],
+              "walls": [
+                {
+                  "id": "w_div_bed",
+                  "x1": 0,
+                  "z1": -3.9,
+                  "x2": 0,
+                  "z2": -1.17,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_kitchen",
+                  "x1": 0,
+                  "z1": 2.18,
+                  "x2": 0,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_l",
+                  "x1": 0,
+                  "z1": 0.62,
+                  "x2": 1.01,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_r",
+                  "x1": 2.48,
+                  "z1": 0.62,
+                  "x2": 4.6,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_bath",
+                  "x1": 2.48,
+                  "z1": 1.95,
+                  "x2": 2.48,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#f8fafc"
+                }
+              ],
+              "openings": [
+                {
+                  "id": "open_front_door",
+                  "type": "door",
+                  "x": -2.02,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "modern_wood",
+                  "color": "#78350f",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_front",
+                  "type": "window",
+                  "x": -3.5,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_back",
+                  "type": "window",
+                  "x": -1.93,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_bed",
+                  "type": "window",
+                  "x": 2.48,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                }
+              ],
+              "extensions": [
+                {
+                  "id": "ext_porch",
+                  "type": "porch",
+                  "x": -2.02,
+                  "z": 5.05,
+                  "width": 3.4,
+                  "depth": 2.1,
+                  "rotY": 0,
+                  "color": "#e2e8f0"
+                }
+              ],
+              "garden": [
+                {
+                  "id": "g_path_1",
+                  "type": "pathway",
+                  "x": -2.02,
+                  "z": 7.1,
+                  "rotY": 0,
+                  "color": "#cbd5e1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_palm_1",
+                  "type": "palm_tree",
+                  "x": -6.1,
+                  "z": 6.3,
+                  "rotY": 0,
+                  "color": "#15803d",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_flower_1",
+                  "type": "flower_bed",
+                  "x": 3.4,
+                  "z": 5.7,
+                  "rotY": 0,
+                  "color": "#f43f5e",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_l",
+                  "type": "fence",
+                  "x": -6,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_gate_main",
+                  "type": "gate",
+                  "x": -2.02,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_r",
+                  "type": "fence",
+                  "x": 5,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                }
+              ],
+              "furniture": [
+                {
+                  "id": "placed_furn_bed_0",
+                  "itemId": "furn_bed",
+                  "x": 2.48,
+                  "y": 0,
+                  "z": -2.42,
+                  "rotY": 0,
+                  "color": "#f59e0b",
+                  "style": "modern_platform",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sofa_1",
+                  "itemId": "furn_sofa",
+                  "x": -3.5,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 1.57,
+                  "color": "#b45309",
+                  "style": "sectional_luxe",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_tv_2",
+                  "itemId": "furn_tv",
+                  "x": -0.64,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": -1.57,
+                  "color": "#0f172a",
+                  "style": "oled_wall",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_table_3",
+                  "itemId": "furn_table",
+                  "x": -2.12,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#78350f",
+                  "style": "coffee_marble",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_carpet_4",
+                  "itemId": "furn_carpet",
+                  "x": -2.21,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#7c2d12",
+                  "style": "kuba_weave",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_stove_5",
+                  "itemId": "furn_stove",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#94a3b8",
+                  "style": "gas_range",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_fridge_6",
+                  "itemId": "furn_fridge",
+                  "x": 0.64,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#cbd5e1",
+                  "style": "french_door",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_cabinet_7",
+                  "itemId": "furn_cabinet",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 1.09,
+                  "rotY": 0,
+                  "color": "#f8fafc",
+                  "style": "upper_lower_set",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_toilet_8",
+                  "itemId": "furn_toilet",
+                  "x": 3.91,
+                  "y": 0,
+                  "z": 2.96,
+                  "rotY": -1.57,
+                  "color": "#ffffff",
+                  "style": "ceramic_modern",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_shower_9",
+                  "itemId": "furn_shower",
+                  "x": 3.86,
+                  "y": 0,
+                  "z": 1.33,
+                  "rotY": 0,
+                  "color": "#bae6fd",
+                  "style": "walkin_glass",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sink_10",
+                  "itemId": "furn_sink",
+                  "x": 2.94,
+                  "y": 0,
+                  "z": 3.2,
+                  "rotY": 3.14,
+                  "color": "#ffffff",
+                  "style": "vanity_mirror",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_lamp_11",
+                  "itemId": "furn_lamp",
+                  "x": -3.86,
+                  "y": 0,
+                  "z": -3.04,
+                  "rotY": 0,
+                  "color": "#fde68a",
+                  "style": "arc_floor",
+                  "isOn": true
+                }
+              ]
+            }
+          },
+          "savedDesignSlots": {},
+          "houseUpgrades": {},
+          "interiorTheme": "warm_terracotta",
+          "electricityBillDue": 0,
+          "waterBillDue": 0,
+          "rentDueAt": 0
+        },
+        "vehicles": [],
+        "activeVehicleId": null,
+        "inventory": [],
+        "friends": [],
+        "friendRequestsIn": [],
+        "friendRequestsOut": [],
+        "followingIds": [],
+        "savedGistIds": [],
+        "gistBio": "",
+        "completedMissionIds": [],
+        "visitedCities": [
+          "kinshasa"
+        ],
+        "createdAt": 1796727086709,
+        "lastActiveAt": 1796727086796,
+        "saveSchemaVersion": 4,
+        "lastMigratedVersion": "3.1.0",
+        "lastCloudSyncAt": 1796727086796
+      },
+      "passwordHash": "c444f62ca9cfb9691cc14e09bc8334e3243b61143194f7164faa4a3d10d2f050e84e9ac1565ad6fbf2f492c4b3ed03e38db2dbe304a35d71a24e26704d975487",
+      "passwordSalt": "243e9cf11903863602aa97581ab0555f",
+      "notifications": [
+        {
+          "id": "notif_1796727086760_2f2w",
+          "emoji": "🆕",
+          "titleKey": "notif.game_updated_title",
+          "bodyKey": "notif.game_updated_body",
+          "vars": {
+            "version": "3.1.0",
+            "summary": "Permanent Cloud Accounts & Update-Safe Save System: Google Cloud Sync, Automatic Progress Saving, Rotating Backups & Safe Schema Migrations — plus Houses, Daily Work Shifts, Shopping & Congolese Radio!"
+          },
+          "createdAt": 1796727086760,
+          "read": false
+        },
+        {
+          "id": "notif_1796727086709",
+          "emoji": "🇨🇩",
+          "titleKey": "notif.welcome_title",
+          "bodyKey": "notif.welcome_body",
+          "createdAt": 1796727086709,
+          "read": false
+        }
+      ],
+      "recoveryHash": "8c275faafe7df30acdf2af75d57d9893fa0406bcd87ea991d0d717ae6f8871100fbebd6786ff5f4f641d3a45097b0e741ef4f4f4425c715712765f3dfafaf328",
+      "recoverySalt": "f9181444f86d50118986f957fd95b219"
+    },
+    "plr_24d7b17a-8fb": {
+      "player": {
+        "id": "plr_24d7b17a-8fb",
+        "username": "HouseTest_2645",
+        "email": "house_test_1796727102645@congolife.cd",
+        "role": "player",
+        "balanceCDF": 200000,
+        "bankSavingsCDF": 0,
+        "energy": 100,
+        "hunger": 89.54999999999998,
+        "reputation": 10,
+        "totalEarnedCDF": 0,
+        "cityId": "kinshasa",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 18,
+          "yaw": 3.141592653589793
+        },
+        "language": "en",
+        "character": {
+          "name": "HouseTest_2645",
+          "gender": "masculine",
+          "skinTone": "#7c4b32",
+          "hairStyle": "short_fade",
+          "hairColor": "#18181b",
+          "faceStyle": "classic",
+          "outfit": "basic_tee",
+          "shoes": "basic_sandals",
+          "accessory": "none"
+        },
+        "job": null,
+        "lastShiftDate": "",
+        "jobHistory": {},
+        "salaryHistory": [],
+        "businesses": [],
+        "housing": {
+          "rentedPropertyId": null,
+          "ownedPropertyIds": [
+            "small_room_matonge"
+          ],
+          "activePropertyId": "small_room_matonge",
+          "furnitureIds": [
+            "furn_bed",
+            "furn_sofa",
+            "furn_tv",
+            "furn_table",
+            "furn_carpet",
+            "furn_stove",
+            "furn_fridge",
+            "furn_cabinet",
+            "furn_toilet",
+            "furn_shower",
+            "furn_sink",
+            "furn_lamp"
+          ],
+          "ownedFurnitureCounts": {
+            "furn_bed": 1,
+            "furn_sofa": 1,
+            "furn_tv": 1,
+            "furn_table": 1,
+            "furn_carpet": 1,
+            "furn_stove": 1,
+            "furn_fridge": 1,
+            "furn_cabinet": 1,
+            "furn_toilet": 1,
+            "furn_shower": 1,
+            "furn_sink": 1,
+            "furn_lamp": 1
+          },
+          "materialsInventory": {},
+          "customDesigns": {
+            "small_room_matonge": {
+              "propertyId": "small_room_matonge",
+              "updatedAt": 1796727102790,
+              "exteriorWallMaterial": "concrete",
+              "exteriorWallColor": "#f59e0b",
+              "floorMaterial": "wooden_floors",
+              "floorColor": "#f5f5f4",
+              "roofStyle": "hip_tile",
+              "roofColor": "#9a3412",
+              "porchColor": "#cbd5e1",
+              "rooms": [
+                {
+                  "id": "room_living",
+                  "name": "Living Room",
+                  "x": -2.3,
+                  "z": 0,
+                  "width": 4.6,
+                  "depth": 7.8,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f5f5f4"
+                },
+                {
+                  "id": "room_bedroom",
+                  "name": "Bedroom",
+                  "x": 2.3,
+                  "z": -1.64,
+                  "width": 4.6,
+                  "depth": 4.52,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "wooden_floors",
+                  "floorColor": "#a16207"
+                },
+                {
+                  "id": "room_kitchen",
+                  "name": "Kitchen",
+                  "x": 1.24,
+                  "z": 2.26,
+                  "width": 2.48,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#fefce8",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f1f5f9"
+                },
+                {
+                  "id": "room_bathroom",
+                  "name": "Bathroom",
+                  "x": 3.54,
+                  "z": 2.26,
+                  "width": 2.12,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#f0f9ff",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#dbeafe"
+                }
+              ],
+              "walls": [
+                {
+                  "id": "w_div_bed",
+                  "x1": 0,
+                  "z1": -3.9,
+                  "x2": 0,
+                  "z2": -1.17,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_kitchen",
+                  "x1": 0,
+                  "z1": 2.18,
+                  "x2": 0,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_l",
+                  "x1": 0,
+                  "z1": 0.62,
+                  "x2": 1.01,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_r",
+                  "x1": 2.48,
+                  "z1": 0.62,
+                  "x2": 4.6,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_bath",
+                  "x1": 2.48,
+                  "z1": 1.95,
+                  "x2": 2.48,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#f8fafc"
+                }
+              ],
+              "openings": [
+                {
+                  "id": "open_front_door",
+                  "type": "door",
+                  "x": -2.02,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "modern_wood",
+                  "color": "#78350f",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_front",
+                  "type": "window",
+                  "x": -3.5,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_back",
+                  "type": "window",
+                  "x": -1.93,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_bed",
+                  "type": "window",
+                  "x": 2.48,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                }
+              ],
+              "extensions": [
+                {
+                  "id": "ext_porch",
+                  "type": "porch",
+                  "x": -2.02,
+                  "z": 5.05,
+                  "width": 3.4,
+                  "depth": 2.1,
+                  "rotY": 0,
+                  "color": "#e2e8f0"
+                }
+              ],
+              "garden": [
+                {
+                  "id": "g_path_1",
+                  "type": "pathway",
+                  "x": -2.02,
+                  "z": 7.1,
+                  "rotY": 0,
+                  "color": "#cbd5e1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_palm_1",
+                  "type": "palm_tree",
+                  "x": -6.1,
+                  "z": 6.3,
+                  "rotY": 0,
+                  "color": "#15803d",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_flower_1",
+                  "type": "flower_bed",
+                  "x": 3.4,
+                  "z": 5.7,
+                  "rotY": 0,
+                  "color": "#f43f5e",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_l",
+                  "type": "fence",
+                  "x": -6,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_gate_main",
+                  "type": "gate",
+                  "x": -2.02,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_r",
+                  "type": "fence",
+                  "x": 5,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                }
+              ],
+              "furniture": [
+                {
+                  "id": "placed_furn_bed_0",
+                  "itemId": "furn_bed",
+                  "x": 2.48,
+                  "y": 0,
+                  "z": -2.42,
+                  "rotY": 0,
+                  "color": "#f59e0b",
+                  "style": "modern_platform",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sofa_1",
+                  "itemId": "furn_sofa",
+                  "x": -3.5,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 1.57,
+                  "color": "#b45309",
+                  "style": "sectional_luxe",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_tv_2",
+                  "itemId": "furn_tv",
+                  "x": -0.64,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": -1.57,
+                  "color": "#0f172a",
+                  "style": "oled_wall",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_table_3",
+                  "itemId": "furn_table",
+                  "x": -2.12,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#78350f",
+                  "style": "coffee_marble",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_carpet_4",
+                  "itemId": "furn_carpet",
+                  "x": -2.21,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#7c2d12",
+                  "style": "kuba_weave",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_stove_5",
+                  "itemId": "furn_stove",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#94a3b8",
+                  "style": "gas_range",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_fridge_6",
+                  "itemId": "furn_fridge",
+                  "x": 0.64,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#cbd5e1",
+                  "style": "french_door",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_cabinet_7",
+                  "itemId": "furn_cabinet",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 1.09,
+                  "rotY": 0,
+                  "color": "#f8fafc",
+                  "style": "upper_lower_set",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_toilet_8",
+                  "itemId": "furn_toilet",
+                  "x": 3.91,
+                  "y": 0,
+                  "z": 2.96,
+                  "rotY": -1.57,
+                  "color": "#ffffff",
+                  "style": "ceramic_modern",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_shower_9",
+                  "itemId": "furn_shower",
+                  "x": 3.86,
+                  "y": 0,
+                  "z": 1.33,
+                  "rotY": 0,
+                  "color": "#bae6fd",
+                  "style": "walkin_glass",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sink_10",
+                  "itemId": "furn_sink",
+                  "x": 2.94,
+                  "y": 0,
+                  "z": 3.2,
+                  "rotY": 3.14,
+                  "color": "#ffffff",
+                  "style": "vanity_mirror",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_lamp_11",
+                  "itemId": "furn_lamp",
+                  "x": -3.86,
+                  "y": 0,
+                  "z": -3.04,
+                  "rotY": 0,
+                  "color": "#fde68a",
+                  "style": "arc_floor",
+                  "isOn": true
+                }
+              ]
+            }
+          },
+          "savedDesignSlots": {},
+          "houseUpgrades": {},
+          "interiorTheme": "warm_terracotta",
+          "electricityBillDue": 0,
+          "waterBillDue": 0,
+          "rentDueAt": 0
+        },
+        "vehicles": [],
+        "activeVehicleId": null,
+        "inventory": [],
+        "friends": [],
+        "friendRequestsIn": [],
+        "friendRequestsOut": [],
+        "followingIds": [],
+        "savedGistIds": [],
+        "gistBio": "",
+        "completedMissionIds": [],
+        "visitedCities": [
+          "kinshasa"
+        ],
+        "createdAt": 1796727102723,
+        "lastActiveAt": 1796727102885,
+        "saveSchemaVersion": 4,
+        "lastMigratedVersion": "3.1.0",
+        "lastCloudSyncAt": 1796727102799
+      },
+      "passwordHash": "02e7f770cba10025bc7cbb93e13a55373a9f8c3a30bae84ec9ccdec2f8b35ce87c65f57a16da52a8e0df83028cac3ff5afb4e928851bbf558d699af96acff8c6",
+      "passwordSalt": "c1e427e91ee2862b8b7242f8dd1b4eec",
+      "notifications": [
+        {
+          "id": "notif_1796727102774_f8xn",
+          "emoji": "🆕",
+          "titleKey": "notif.game_updated_title",
+          "bodyKey": "notif.game_updated_body",
+          "vars": {
+            "version": "3.1.0",
+            "summary": "Permanent Cloud Accounts & Update-Safe Save System: Google Cloud Sync, Automatic Progress Saving, Rotating Backups & Safe Schema Migrations — plus Houses, Daily Work Shifts, Shopping & Congolese Radio!"
+          },
+          "createdAt": 1796727102774,
+          "read": false
+        },
+        {
+          "id": "notif_1796727102723",
+          "emoji": "🇨🇩",
+          "titleKey": "notif.welcome_title",
+          "bodyKey": "notif.welcome_body",
+          "createdAt": 1796727102723,
+          "read": false
+        }
+      ],
+      "recoveryHash": "c2f15540a44ee9eb18c606b14935205ccc3b4ca86c5adc50a71be1f06f009a3eb79366ae7d473460d9399e199b1f4356a22401781c8b92828e4b233e437c8db8",
+      "recoverySalt": "ace154e7b45dff1fde121a1b0f5fe66f"
+    },
+    "plr_1ff69c35-ebf": {
+      "player": {
+        "id": "plr_1ff69c35-ebf",
+        "username": "HouseTest_6172",
+        "email": "house_test_1796727116172@congolife.cd",
+        "role": "player",
+        "balanceCDF": 200000,
+        "bankSavingsCDF": 0,
+        "energy": 100,
+        "hunger": 90,
+        "reputation": 10,
+        "totalEarnedCDF": 0,
+        "cityId": "kinshasa",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 18,
+          "yaw": 3.141592653589793
+        },
+        "language": "en",
+        "character": {
+          "name": "HouseTest_6172",
+          "gender": "masculine",
+          "skinTone": "#7c4b32",
+          "hairStyle": "short_fade",
+          "hairColor": "#18181b",
+          "faceStyle": "classic",
+          "outfit": "basic_tee",
+          "shoes": "basic_sandals",
+          "accessory": "none"
+        },
+        "job": null,
+        "lastShiftDate": "",
+        "jobHistory": {},
+        "salaryHistory": [],
+        "businesses": [],
+        "housing": {
+          "rentedPropertyId": null,
+          "ownedPropertyIds": [
+            "small_room_matonge"
+          ],
+          "activePropertyId": "small_room_matonge",
+          "furnitureIds": [
+            "furn_bed",
+            "furn_sofa",
+            "furn_tv",
+            "furn_table",
+            "furn_carpet",
+            "furn_stove",
+            "furn_fridge",
+            "furn_cabinet",
+            "furn_toilet",
+            "furn_shower",
+            "furn_sink",
+            "furn_lamp"
+          ],
+          "ownedFurnitureCounts": {
+            "furn_bed": 1,
+            "furn_sofa": 1,
+            "furn_tv": 1,
+            "furn_table": 1,
+            "furn_carpet": 1,
+            "furn_stove": 1,
+            "furn_fridge": 1,
+            "furn_cabinet": 1,
+            "furn_toilet": 1,
+            "furn_shower": 1,
+            "furn_sink": 1,
+            "furn_lamp": 1
+          },
+          "materialsInventory": {},
+          "customDesigns": {
+            "small_room_matonge": {
+              "propertyId": "small_room_matonge",
+              "updatedAt": 1796727116364,
+              "exteriorWallMaterial": "concrete",
+              "exteriorWallColor": "#f59e0b",
+              "floorMaterial": "wooden_floors",
+              "floorColor": "#f5f5f4",
+              "roofStyle": "hip_tile",
+              "roofColor": "#9a3412",
+              "porchColor": "#cbd5e1",
+              "rooms": [
+                {
+                  "id": "room_living",
+                  "name": "Living Room",
+                  "x": -2.3,
+                  "z": 0,
+                  "width": 4.6,
+                  "depth": 7.8,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f5f5f4"
+                },
+                {
+                  "id": "room_bedroom",
+                  "name": "Bedroom",
+                  "x": 2.3,
+                  "z": -1.64,
+                  "width": 4.6,
+                  "depth": 4.52,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#faf5ef",
+                  "floorMaterial": "wooden_floors",
+                  "floorColor": "#a16207"
+                },
+                {
+                  "id": "room_kitchen",
+                  "name": "Kitchen",
+                  "x": 1.24,
+                  "z": 2.26,
+                  "width": 2.48,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#fefce8",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#f1f5f9"
+                },
+                {
+                  "id": "room_bathroom",
+                  "name": "Bathroom",
+                  "x": 3.54,
+                  "z": 2.26,
+                  "width": 2.12,
+                  "depth": 3.28,
+                  "height": 3.2,
+                  "wallMaterial": "concrete",
+                  "wallColor": "#f0f9ff",
+                  "floorMaterial": "tiles",
+                  "floorColor": "#dbeafe"
+                }
+              ],
+              "walls": [
+                {
+                  "id": "w_div_bed",
+                  "x1": 0,
+                  "z1": -3.9,
+                  "x2": 0,
+                  "z2": -1.17,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_kitchen",
+                  "x1": 0,
+                  "z1": 2.18,
+                  "x2": 0,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_l",
+                  "x1": 0,
+                  "z1": 0.62,
+                  "x2": 1.01,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_horiz_r",
+                  "x1": 2.48,
+                  "z1": 0.62,
+                  "x2": 4.6,
+                  "z2": 0.62,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#faf5ef"
+                },
+                {
+                  "id": "w_div_bath",
+                  "x1": 2.48,
+                  "z1": 1.95,
+                  "x2": 2.48,
+                  "z2": 3.9,
+                  "height": 3.2,
+                  "material": "concrete",
+                  "color": "#f8fafc"
+                }
+              ],
+              "openings": [
+                {
+                  "id": "open_front_door",
+                  "type": "door",
+                  "x": -2.02,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "modern_wood",
+                  "color": "#78350f",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_front",
+                  "type": "window",
+                  "x": -3.5,
+                  "z": 3.9,
+                  "rotY": 0,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_back",
+                  "type": "window",
+                  "x": -1.93,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "open_win_bed",
+                  "type": "window",
+                  "x": 2.48,
+                  "z": -3.9,
+                  "rotY": 3.14,
+                  "style": "panoramic",
+                  "color": "#1e293b",
+                  "isOpen": false
+                }
+              ],
+              "extensions": [
+                {
+                  "id": "ext_porch",
+                  "type": "porch",
+                  "x": -2.02,
+                  "z": 5.05,
+                  "width": 3.4,
+                  "depth": 2.1,
+                  "rotY": 0,
+                  "color": "#e2e8f0"
+                }
+              ],
+              "garden": [
+                {
+                  "id": "g_path_1",
+                  "type": "pathway",
+                  "x": -2.02,
+                  "z": 7.1,
+                  "rotY": 0,
+                  "color": "#cbd5e1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_palm_1",
+                  "type": "palm_tree",
+                  "x": -6.1,
+                  "z": 6.3,
+                  "rotY": 0,
+                  "color": "#15803d",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_flower_1",
+                  "type": "flower_bed",
+                  "x": 3.4,
+                  "z": 5.7,
+                  "rotY": 0,
+                  "color": "#f43f5e",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_l",
+                  "type": "fence",
+                  "x": -6,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_gate_main",
+                  "type": "gate",
+                  "x": -2.02,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#1e293b",
+                  "isOpen": false
+                },
+                {
+                  "id": "g_fence_r",
+                  "type": "fence",
+                  "x": 5,
+                  "z": 8.3,
+                  "rotY": 0,
+                  "color": "#d6d3d1",
+                  "isOpen": false
+                }
+              ],
+              "furniture": [
+                {
+                  "id": "placed_furn_bed_0",
+                  "itemId": "furn_bed",
+                  "x": 2.48,
+                  "y": 0,
+                  "z": -2.42,
+                  "rotY": 0,
+                  "color": "#f59e0b",
+                  "style": "modern_platform",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sofa_1",
+                  "itemId": "furn_sofa",
+                  "x": -3.5,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 1.57,
+                  "color": "#b45309",
+                  "style": "sectional_luxe",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_tv_2",
+                  "itemId": "furn_tv",
+                  "x": -0.64,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": -1.57,
+                  "color": "#0f172a",
+                  "style": "oled_wall",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_table_3",
+                  "itemId": "furn_table",
+                  "x": -2.12,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#78350f",
+                  "style": "coffee_marble",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_carpet_4",
+                  "itemId": "furn_carpet",
+                  "x": -2.21,
+                  "y": 0,
+                  "z": -0.7,
+                  "rotY": 0,
+                  "color": "#7c2d12",
+                  "style": "kuba_weave",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_stove_5",
+                  "itemId": "furn_stove",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#94a3b8",
+                  "style": "gas_range",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_fridge_6",
+                  "itemId": "furn_fridge",
+                  "x": 0.64,
+                  "y": 0,
+                  "z": 3.12,
+                  "rotY": 3.14,
+                  "color": "#cbd5e1",
+                  "style": "french_door",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_cabinet_7",
+                  "itemId": "furn_cabinet",
+                  "x": 1.66,
+                  "y": 0,
+                  "z": 1.09,
+                  "rotY": 0,
+                  "color": "#f8fafc",
+                  "style": "upper_lower_set",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_toilet_8",
+                  "itemId": "furn_toilet",
+                  "x": 3.91,
+                  "y": 0,
+                  "z": 2.96,
+                  "rotY": -1.57,
+                  "color": "#ffffff",
+                  "style": "ceramic_modern",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_shower_9",
+                  "itemId": "furn_shower",
+                  "x": 3.86,
+                  "y": 0,
+                  "z": 1.33,
+                  "rotY": 0,
+                  "color": "#bae6fd",
+                  "style": "walkin_glass",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_sink_10",
+                  "itemId": "furn_sink",
+                  "x": 2.94,
+                  "y": 0,
+                  "z": 3.2,
+                  "rotY": 3.14,
+                  "color": "#ffffff",
+                  "style": "vanity_mirror",
+                  "isOn": true
+                },
+                {
+                  "id": "placed_furn_lamp_11",
+                  "itemId": "furn_lamp",
+                  "x": -3.86,
+                  "y": 0,
+                  "z": -3.04,
+                  "rotY": 0,
+                  "color": "#fde68a",
+                  "style": "arc_floor",
+                  "isOn": true
+                }
+              ]
+            }
+          },
+          "savedDesignSlots": {},
+          "houseUpgrades": {},
+          "interiorTheme": "warm_terracotta",
+          "electricityBillDue": 0,
+          "waterBillDue": 0,
+          "rentDueAt": 0
+        },
+        "vehicles": [],
+        "activeVehicleId": null,
+        "inventory": [],
+        "friends": [],
+        "friendRequestsIn": [],
+        "friendRequestsOut": [],
+        "followingIds": [],
+        "savedGistIds": [],
+        "gistBio": "",
+        "completedMissionIds": [],
+        "visitedCities": [
+          "kinshasa"
+        ],
+        "createdAt": 1796727116280,
+        "lastActiveAt": 1796727116372,
+        "saveSchemaVersion": 4,
+        "lastMigratedVersion": "3.1.0",
+        "lastCloudSyncAt": 1796727116372
+      },
+      "passwordHash": "4804c1ef7ddc6cccc816b7a23921233d0181793b270e46df9183366ecece21b53c01f23f1d1297f85a9d94b2911e7f5aa5ecf21634455f49c2fca4bcaa83d614",
+      "passwordSalt": "433d3880a2ae403ff00a5e57dac3868a",
+      "notifications": [
+        {
+          "id": "notif_1796727116344_0280",
+          "emoji": "🆕",
+          "titleKey": "notif.game_updated_title",
+          "bodyKey": "notif.game_updated_body",
+          "vars": {
+            "version": "3.1.0",
+            "summary": "Permanent Cloud Accounts & Update-Safe Save System: Google Cloud Sync, Automatic Progress Saving, Rotating Backups & Safe Schema Migrations — plus Houses, Daily Work Shifts, Shopping & Congolese Radio!"
+          },
+          "createdAt": 1796727116344,
+          "read": false
+        },
+        {
+          "id": "notif_1796727116280",
+          "emoji": "🇨🇩",
+          "titleKey": "notif.welcome_title",
+          "bodyKey": "notif.welcome_body",
+          "createdAt": 1796727116280,
+          "read": false
+        }
+      ],
+      "recoveryHash": "7eb4875f417f0648b1083445207fd8b21ee92a4c762bf26ec92814e01d696a3b89f147d406bf76a95d89450a0cf7b52b1e0d79739c9f156a5c978e4ad1c6ac01",
+      "recoverySalt": "edc2663cfb4d4d6f03547bc2f757efaf"
+    }
+  },
+  "usernameIndex": {
+    "shifttester": "plr_56a5c356-ca5",
+    "housetest_6633": "plr_20001ed8-97b",
+    "housetest_2645": "plr_24d7b17a-8fb",
+    "housetest_6172": "plr_1ff69c35-ebf"
+  },
+  "emailIndex": {
+    "shifttest_1796650565100@test.cd": "plr_56a5c356-ca5",
+    "house_test_1796727086633@congolife.cd": "plr_20001ed8-97b",
+    "house_test_1796727102645@congolife.cd": "plr_24d7b17a-8fb",
+    "house_test_1796727116172@congolife.cd": "plr_1ff69c35-ebf"
+  },
+  "firebaseUidIndex": {},
+  "chatMessages": [
+    {
+      "id": "msg_welcome",
+      "channel": "global",
+      "fromId": "system",
+      "fromName": "CONGO LIFE 🇨🇩",
+      "cityId": "kinshasa",
+      "text": "Mbote! Welcome to CONGO LIFE. Start with 200,000 CDF and build your future across the DRC!",
+      "createdAt": 1796544313115
+    }
+  ],
+  "gists": [
+    {
+      "id": "gist_welcome_kinshasa",
+      "authorId": "system_congogist",
+      "authorName": "Congo Gist Official",
+      "authorUsername": "CongoGist",
+      "authorVerified": true,
+      "cityId": "kinshasa",
+      "category": "street",
+      "vibe": "Hot Tea ☕",
+      "text": "Mbote DRC! Welcome to Congo Gist — drop the hottest street news, rumba debates, hustle updates & city vibes across #Kinshasa, #Lubumbashi, and #Goma. What is the gist in your hood today?",
+      "hashtags": [
+        "Kinshasa",
+        "Lubumbashi",
+        "Goma",
+        "CongoGist"
+      ],
+      "reactions": {
+        "fire": [
+          "system_1"
+        ],
+        "laugh": [],
+        "love": [
+          "system_2"
+        ],
+        "shock": []
+      },
+      "repostedBy": [],
+      "replies": [
+        {
+          "id": "rep_welcome_1",
+          "authorId": "system_kinbuzz",
+          "authorName": "Kinshasa Boulevard Buzz",
+          "authorUsername": "KinshasaBuzz",
+          "cityId": "kinshasa",
+          "text": "Traffic on Boulevard du 30 Juin is moving smooth right now! Yellow taxis & wewa motos outside Gombe.",
+          "likedBy": [],
+          "createdAt": 1796543233115
+        }
+      ],
+      "createdAt": 1796541793115
+    },
+    {
+      "id": "gist_rumba_poll",
+      "authorId": "system_rumba",
+      "authorName": "Rumba & Culture Desk",
+      "authorUsername": "RumbaNation",
+      "authorVerified": true,
+      "cityId": "kinshasa",
+      "category": "music",
+      "vibe": "Rumba 🎵",
+      "text": "Friday night Matonge debate: Which era of Congolese music gets the whole avenue dancing fastest? Vote below and drop your top track! #Rumba #Matonge #CongoMusic",
+      "hashtags": [
+        "Rumba",
+        "Matonge",
+        "CongoMusic"
+      ],
+      "poll": {
+        "question": "Best Friday night vibe in Kinshasa?",
+        "options": [
+          {
+            "id": "opt_1",
+            "text": "Classic Ndombolo & Koffi / Werrason",
+            "voterIds": []
+          },
+          {
+            "id": "opt_2",
+            "text": "Modern Afrobeats & Fally Ipupa",
+            "voterIds": []
+          },
+          {
+            "id": "opt_3",
+            "text": "Timeless Franco & TP OK Jazz Rumba",
+            "voterIds": []
+          }
+        ]
+      },
+      "reactions": {
+        "fire": [],
+        "laugh": [],
+        "love": [],
+        "shock": []
+      },
+      "repostedBy": [],
+      "replies": [],
+      "createdAt": 1796542813115
+    },
+    {
+      "id": "gist_hustle_watch",
+      "authorId": "system_lubum",
+      "authorName": "Katanga Hustle Report",
+      "authorUsername": "KatangaHustle",
+      "authorVerified": true,
+      "cityId": "lubumbashi",
+      "category": "hustle",
+      "vibe": "Motivation 💪",
+      "text": "From 200,000 CDF to owning shops and luxury whips — drop your best tip for growing fast in #Lubumbashi and #Kinshasa! #HustleDRC #CongoLife",
+      "hashtags": [
+        "Lubumbashi",
+        "Kinshasa",
+        "HustleDRC",
+        "CongoLife"
+      ],
+      "reactions": {
+        "fire": [],
+        "laugh": [],
+        "love": [],
+        "shock": []
+      },
+      "repostedBy": [],
+      "replies": [],
+      "createdAt": 1796543593115
+    }
+  ],
+  "world": {
+    "timeOfDay": 11.865277777777777,
+    "timeMode": "realtime",
+    "weather": "sunny",
+    "taxRate": 0.05,
+    "salaryMultiplier": 1,
+    "priceMultiplier": 1,
+    "announcement": ""
+  },
+  "customLanguages": [],
+  "translationOverrides": {},
+  "adminClaimHash": null,
+  "adminClaimSalt": null,
+  "ownerEmail": null,
+  "reports": []
+}

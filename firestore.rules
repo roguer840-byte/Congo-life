@@ -1,0 +1,381 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'chijiokemagnusokorie@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidUserMeta(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'playerId',
+          'username',
+          'email',
+          'saveSchemaVersion',
+          'gameVersion',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'playerId',
+          'username',
+          'email',
+          'saveSchemaVersion',
+          'gameVersion',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && isValidId(data.playerId)
+        && data.playerId.size() >= 3
+        && data.playerId.size() <= 64
+        && data.username is string
+        && data.username.size() >= 3
+        && data.username.size() <= 32
+        && data.email is string
+        && data.email.size() <= 120
+        && data.saveSchemaVersion is int
+        && data.saveSchemaVersion >= 1
+        && data.saveSchemaVersion <= 100
+        && data.gameVersion is string
+        && data.gameVersion.size() >= 1
+        && data.gameVersion.size() <= 32
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPlayerSave(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'playerId',
+          'saveSchemaVersion',
+          'gameVersion',
+          'reason',
+          'balanceCDF',
+          'bankSavingsCDF',
+          'totalEarnedCDF',
+          'cityId',
+          'language',
+          'playerData',
+          'notifications',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'playerId',
+          'saveSchemaVersion',
+          'gameVersion',
+          'reason',
+          'balanceCDF',
+          'bankSavingsCDF',
+          'totalEarnedCDF',
+          'cityId',
+          'language',
+          'playerData',
+          'notifications',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && isValidId(data.playerId)
+        && data.playerId.size() >= 3
+        && data.playerId.size() <= 64
+        && data.saveSchemaVersion is int
+        && data.saveSchemaVersion >= 1
+        && data.saveSchemaVersion <= 100
+        && data.gameVersion is string
+        && data.gameVersion.size() >= 1
+        && data.gameVersion.size() <= 32
+        && data.reason is string
+        && data.reason.size() >= 1
+        && data.reason.size() <= 64
+        && data.balanceCDF is number
+        && data.balanceCDF >= 0
+        && data.bankSavingsCDF is number
+        && data.bankSavingsCDF >= 0
+        && data.totalEarnedCDF is number
+        && data.totalEarnedCDF >= 0
+        && data.cityId is string
+        && data.cityId.size() >= 1
+        && data.cityId.size() <= 32
+        && data.language is string
+        && data.language.size() >= 1
+        && data.language.size() <= 16
+        && data.playerData is map
+        && data.playerData.keys().hasAll(['id', 'username', 'balanceCDF', 'housing'])
+        && data.playerData.id is string
+        && data.playerData.id == data.playerId
+        && data.playerData.username is string
+        && data.playerData.username.size() <= 32
+        && data.playerData.balanceCDF is number
+        && data.playerData.balanceCDF >= 0
+        && data.playerData.housing is map
+        && data.notifications is list
+        && data.notifications.size() <= 50
+        && (data.notifications.size() == 0 || data.notifications[0] is map)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCloudBackup(data, userId, backupId) {
+      return data.keys().hasAll([
+          'uid',
+          'playerId',
+          'backupId',
+          'trigger',
+          'saveSchemaVersion',
+          'gameVersion',
+          'balanceCDF',
+          'summary',
+          'playerData',
+          'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'playerId',
+          'backupId',
+          'trigger',
+          'saveSchemaVersion',
+          'gameVersion',
+          'balanceCDF',
+          'summary',
+          'playerData',
+          'createdAt'
+        ])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && isValidId(data.playerId)
+        && data.playerId.size() >= 3
+        && data.playerId.size() <= 64
+        && isValidId(data.backupId)
+        && data.backupId == backupId
+        && data.backupId.size() >= 3
+        && data.backupId.size() <= 80
+        && data.trigger is string
+        && data.trigger.size() >= 1
+        && data.trigger.size() <= 64
+        && data.saveSchemaVersion is int
+        && data.saveSchemaVersion >= 1
+        && data.saveSchemaVersion <= 100
+        && data.gameVersion is string
+        && data.gameVersion.size() >= 1
+        && data.gameVersion.size() <= 32
+        && data.balanceCDF is number
+        && data.balanceCDF >= 0
+        && data.summary is map
+        && data.playerData is map
+        && data.playerData.keys().hasAll(['id', 'username', 'balanceCDF', 'housing'])
+        && data.playerData.id is string
+        && data.playerData.id == data.playerId
+        && data.playerData.housing is map
+        && data.createdAt is timestamp;
+    }
+
+    function isValidPublicProfile(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'playerId',
+          'username',
+          'characterName',
+          'cityId',
+          'reputation',
+          'netWorthCDF',
+          'shiftsCompleted',
+          'gameVersion',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'playerId',
+          'username',
+          'characterName',
+          'cityId',
+          'reputation',
+          'netWorthCDF',
+          'shiftsCompleted',
+          'gameVersion',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && isValidId(data.playerId)
+        && data.playerId.size() >= 3
+        && data.playerId.size() <= 64
+        && data.username is string
+        && data.username.size() >= 3
+        && data.username.size() <= 32
+        && data.characterName is string
+        && data.characterName.size() >= 1
+        && data.characterName.size() <= 32
+        && data.cityId is string
+        && data.cityId.size() >= 1
+        && data.cityId.size() <= 32
+        && data.reputation is number
+        && data.reputation >= 0
+        && data.netWorthCDF is number
+        && data.netWorthCDF >= 0
+        && data.shiftsCompleted is int
+        && data.shiftsCompleted >= 0
+        && data.gameVersion is string
+        && data.gameVersion.size() >= 1
+        && data.gameVersion.size() <= 32
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /test/connection {
+      allow get: if isSignedIn();
+      allow list, write: if false;
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && (isOwner(adminUid) || isAdmin());
+      allow list, write: if false;
+    }
+
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if false;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidUserMeta(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidUserMeta(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'playerId',
+          'username',
+          'saveSchemaVersion',
+          'gameVersion',
+          'updatedAt'
+        ])
+        && (isOwner(userId) || isAdmin());
+      allow delete: if false;
+
+      match /saves/{saveId} {
+        allow get: if isSignedIn() && isValidId(userId) && isValidId(saveId) && (isOwner(userId) || isAdmin());
+        allow list: if isSignedIn() && isValidId(userId) && resource.data.uid == request.auth.uid;
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && saveId == 'current'
+          && isOwner(userId)
+          && isValidPlayerSave(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && saveId == 'current'
+          && isOwner(userId)
+          && isValidPlayerSave(incoming(), userId)
+          && incoming().uid == existing().uid
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'playerId',
+            'saveSchemaVersion',
+            'gameVersion',
+            'reason',
+            'balanceCDF',
+            'bankSavingsCDF',
+            'totalEarnedCDF',
+            'cityId',
+            'language',
+            'playerData',
+            'notifications',
+            'updatedAt'
+          ]);
+        allow delete: if false;
+      }
+
+      match /backups/{backupId} {
+        allow get: if isSignedIn() && isValidId(userId) && isValidId(backupId) && (isOwner(userId) || isAdmin());
+        allow list: if isSignedIn() && isValidId(userId) && resource.data.uid == request.auth.uid;
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(backupId)
+          && isOwner(userId)
+          && isValidCloudBackup(incoming(), userId, backupId)
+          && incoming().createdAt == request.time;
+        allow update, delete: if false;
+      }
+    }
+
+    match /publicProfiles/{userId} {
+      allow get: if isSignedIn() && isValidId(userId);
+      allow list: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidPublicProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidPublicProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'playerId',
+          'username',
+          'characterName',
+          'cityId',
+          'reputation',
+          'netWorthCDF',
+          'shiftsCompleted',
+          'gameVersion',
+          'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+  }
+}
